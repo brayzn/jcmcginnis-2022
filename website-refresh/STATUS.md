@@ -34,8 +34,8 @@
 - **Open:** no approved full rewrite yet; the homepage letter and README truth-check are queued;
   launch scope and featured list remain open.
 
-_Trust First_ is in author review on a separate draft PR. The account-invite story carries the
-rewrite; the open question is whether that scene supplies enough proof. _Directed Chaos_ is
+_Trust First_ is in author review on draft PR #66. The account-invite and multi-currency stories
+carry the rewrite. The essay stands alone; its revision history is separate. _Directed Chaos_ is
 unchanged.
 
 ## Baseline
