@@ -40,11 +40,11 @@ and all that.
 The limit gave us a way to stop the immediate damage. It also left a merchant with a launch
 problem. We still owed them something that worked at the speed they needed.
 
-What I remember next is being asked what I thought the fix was.
+I thought they’d bring in somebody senior. Or that I’d need another approval before I went near
+that limit again.
 
-I thought they’d bring in somebody senior. Or that there’d be some new approval I’d have to get
-before I went near that limit again. Neither happened. I knew how I’d broken it. The job was to go
-fix it and come back when I could say why I thought it would hold.
+Instead they asked what I thought the fix was. I was to go do it and come back when I could say
+why I thought it would hold.
 
 It was a good question. By then I knew quite a lot about how _not_ to send an invitation.
 :::
