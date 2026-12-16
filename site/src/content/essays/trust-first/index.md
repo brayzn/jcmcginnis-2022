@@ -28,10 +28,10 @@ versions:
 :::changed{since="rev-01"}
 I broke Shopify in my first year, with an invitation.
 
-When a merchant opens a new shop, the people who already buy from them ought to be able to
-sign in on opening day. Our Plus merchants had too many customers to invite by hand. I’d been
-working on getting the invitations out fast enough, and one of the things we did was raise
-the limit on how quickly the requests could come in.
+I was building an app for our Plus merchants. If you were opening a new shop and bringing your
+customers with you, the app could invite all of them to set up accounts at once. That meant a
+great many more invitations than Shopify was used to sending. We gave the app an exception to
+the API rate limit.
 
 Then I got paged.
 
@@ -42,29 +42,35 @@ it being careful. The invites were coming through faster than the databases coul
 The limit gave us a quick way to stop the damage. It did nothing for the merchant whose launch
 now had an invitation problem again.
 
-I was waiting for somebody senior to appear. Failing that, a new rule about whose permission
-I’d need before I could go near the limit. I wouldn’t have had much to say against either.
+I knew I’d have to fix the app. I figured I’d also have to find somebody senior to sign off on
+whatever I did next. At the very least, I expected there’d be a new rule about who could say yes.
 
-What they wanted to know was how I thought I’d fix it. I was to come back when I could tell
-them why I thought it would hold.
+What they wanted to know was how I thought I’d fix it. Then I could go and do it. I didn’t need
+anybody to say yes first.
 
-Nobody yelled. I went back to the invitations.
+Nobody yelled. I went back to the app.
 :::
 
-In 2017 I put my hand up for multi-currency. People called it open-heart surgery. The shops
-were, of course, still open.
+The page had settled one thing for me: by the time anybody asked what I thought, I knew the app
+was broken. The next time somebody asked me to reconsider, it wasn’t nearly so obvious.
+
+I put my hand up to help Shopify sell in more than one currency. People called it open-heart
+surgery. The shops were, of course, still open.
 
 Two years, people said. There were four or five of us, and in a couple of weeks we had something
 we could show. We’d come up with a bit of metaprogramming to handle currency conversion. Magic
 conversion. It was quite a pleasing thing to get working.
 
-Phil Tolton, in Montreal, wasn’t going to let us ship it. I flew out to talk to him. I meant to
-talk him into letting us keep the trick.
+I liked how little the trick asked you to think about conversion. Phil Tolton, in Montreal, was
+worried about precisely that. He wouldn’t let us ship the design. I flew out to make the case
+for keeping it.
 
-Phil was thinking about the developer who came after us. That person could write an entirely
-ordinary-looking line of code and mix up currencies without realizing it. Nothing had to go
-wrong with our demo for that to be true. By the time I left Montreal I was thinking about how
-long we’d be asking other people to live with our cleverness.
+Phil was thinking about the developer who’d have to work with it without knowing what we knew.
+That person could write an ordinary-looking line of code and mix up currencies without realizing
+it. Nothing had to go wrong with our demo for that to be true. By the time I left Montreal I was
+thinking about how long we’d be asking other people to live with our cleverness.
+
+We built another prototype. Then another.
 
 Phil’s a good friend now.
 
@@ -78,16 +84,12 @@ But what are they supposed to earn it with if all we leave them are the decision
 made for them? I’d given the people at Shopify a good reason to doubt my judgment. They left
 me with a decision that required it.
 
-I want to be able to tell you that something can’t go out as it is, and leave you with the
-question of what would make it good enough. I want you to be able to tell me the same thing
-when I’m rather pleased with what I’ve built. That’s a dearer sort of trust than I used to
-think. There’s always a moment when I could spare myself the trouble and make the decision
-for both of us.
+I’m often the one who can stop something from going out now. Sometimes I can see the trouble
+and think I can see the fix, too. I have to be careful what I do with that second thought.
+I can tell you why this can’t go out as it is and leave you with the question of what would
+make it good enough.
+
+I want you to be able to tell me the same thing when I’m rather pleased with what I’ve built.
+That’s a dearer sort of trust than I used to think. There’s always a moment when I could spare
+myself the trouble and make the decision for both of us.
 :::
-
-We built the next prototype. There would be dozens of prototypes and some fairly involved arguments
-about exchange rates before we shipped. In the version we shipped, the amount in the shop’s currency
-and the amount in the customer’s were kept together, with room for the older code that still expected
-one. We called it MoneyBag. It took us less than a year.
-
-The work had stayed with us. Our first answer hadn’t.
