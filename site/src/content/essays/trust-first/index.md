@@ -26,63 +26,82 @@ versions:
 
 <!-- prettier-ignore -->
 :::changed{since="rev-01"}
-I broke Shopify in my first year. Account invites, of all things.
+I broke Shopify in my first year, with an invitation.
 
-I’d been working on getting them out fast enough for our biggest merchants. There’s a limit to how
-fast you can ask Shopify to do something over the API. We raised that limit so those merchants could
-send more invites. Then I got paged. The invites were overloading the databases.
+When a merchant opens a new shop, the people who already buy from them ought to be able to
+sign in on opening day. Our Plus merchants had too many customers to invite by hand. I’d been
+working on getting the invitations out fast enough, and one of the things we did was raise
+the limit on how quickly the requests could come in.
+
+Then I got paged.
 
 Oh fuck.
 
-I wasn’t one to break things. Or at least that’s how I thought of myself. Perfectionist millennial
-and all that.
+I wasn’t one to break things. A perfectionist millennial, if you like, though I’d have called
+it being careful. The invites were coming through faster than the databases could take them.
+The limit gave us a quick way to stop the damage. It did nothing for the merchant whose launch
+now had an invitation problem again.
 
-The limit gave us a way to stop the immediate damage. It also left a merchant with a launch
-problem. We still owed them something that worked at the speed they needed.
+I was waiting for somebody senior to appear. Failing that, a new rule about whose permission
+I’d need before I could go near the limit. I wouldn’t have had much to say against either.
 
-I thought they’d bring in somebody senior. Or that I’d need another approval before I went near
-that limit again.
+What they wanted to know was how I thought I’d fix it. I was to come back when I could tell
+them why I thought it would hold.
 
-Instead they asked what I thought the fix was. I was to go do it and come back when I could say
-why I thought it would hold.
-
-It was a good question. By then I knew quite a lot about how _not_ to send an invitation.
+Nobody yelled. I went back to the invitations.
 :::
 
-I’d still rather somebody stop me _before_ I break Shopify. A little later, somebody did.
+In 2017 I put my hand up for multi-currency. People called it open-heart surgery. The shops
+were, of course, still open.
 
-I’d put my hand up to help shops sell in more than one currency. People were calling it open-heart
-surgery and talking about two years. We had a prototype in a couple of weeks. The team in Montreal
-took a look and killed it. Too much risk on the payments side.
+Two years, people said. There were four or five of us, and in a couple of weeks we had something
+we could show. We’d come up with a trick that let the code convert money without the developer
+having to write out the conversion. A little metaprogramming and a great deal of apparent
+simplicity. It was quite a pleasing thing to get working.
 
-Fair. Say you’re in Ohio buying something from a shop that prices everything in Canadian dollars.
-You’re paying in US dollars. Somewhere in Shopify there’s a piece of code looking at a hundred
-dollars. Whose dollars? I’d quite like to know before we charge your card.
+Phil Tolton, in Montreal, wasn’t going to let us ship it. I flew out to talk to him. I meant
+to talk him into letting us keep the trick.
+
+Take a hundred dollars. I have a shop in Canada and you’re buying from me in Ohio. My books
+are in Canadian dollars; you paid in American. Now you’ve sent the thing back. The developer
+writing your refund reaches for the total. A hundred. There’s nothing particularly suspicious
+about a hundred.
+
+Phil could see what we were leaving for that developer. We’d made the conversion look like
+something you didn’t have to think about, when the currency was precisely what you needed to
+think about. You could do the right arithmetic on the wrong money. It might look fine to the
+next person who read the code, too.
+
+By the time I left Montreal I was thinking about how long we’d be asking other people to
+live with our cleverness.
+
+Phil’s a good friend now.
 
 <!-- prettier-ignore -->
 :::changed{since="rev-01"}
-We built the next prototype too. And the one after that. We ended up keeping the two amounts
-together so the old code could still read the one it knew about. We called them MoneyBags and
-shipped in under a year.
+We were the ones who built the next prototype. There would be dozens, and arguments about who
+could make a little money out of the difference between two rates. What finally held up was
+keeping two amounts together from the start: the amount in the shop’s currency and the amount
+in the customer’s. MoneyBag, we called it. The older code could still read the amount it
+expected while we worked our way through all the places that needed to know about the other one.
 
-The part I’m grateful for is that Montreal could tell us we’d got it wrong and still leave us
-with the problem.
+We shipped in under a year.
 :::
 
-I think about that when I’m the one who gets to say no. The temptation comes a little later, when I
-can see a fix and I know how long it’ll take me to explain it. You’ve been beating your head against
-this thing. _Let me take it off your plate._
+I think about Montreal when I can see the trouble in somebody else’s work. I can stop it going
+out. Then comes the part I’m rather more likely to get wrong. I can see a fix, too, and it’ll
+take me nearly as long to explain it as it would to do it myself. _Let me take that off your
+plate._ I can mean it kindly. I get to go home feeling useful. You get to go home wondering
+what I’ll let you do next.
 
-I could mean that kindly. You could spend the rest of the week wondering whether I’d ever give you
-work like that again.
+There are things I wouldn’t let you try twice on your own. Someone who knows payments inside
+out can sit beside you, and sometimes the work really does have to go to somebody else. I owe
+you a conversation in that case. You shouldn’t have to find out where you stand by seeing who
+gets invited to the next meeting.
 
-Sometimes I’d ask somebody who knows payments inside out to sit down with you. Sometimes I really
-would hand it off. Then I owe you a conversation about why and what would get the work back in your
-hands. You shouldn’t have to work it out from who gets invited to the next meeting.
+I’d like you to come find me before either of us knows there’s a problem. You have an order
+in front of you and a number that looks wrong. I can send you away until you’re sure. That
+will save me some time, including, quite possibly, the next time you see a number like it.
 
-The next time there’s a number on your screen you can’t make sense of, I’d like you to come find me
-while it’s still _I think something’s wrong_. If I send you away until you’re sure, I’ll get my ten
-minutes back. Next time you’ll know to wait until you have a better case.
-
-Or we can pull up the order. Maybe it’s a hundred Canadian dollars, exactly as it should be. I don’t
-mind spending ten minutes finding that out with you.
+Or we can pull up the order. Maybe it’s a hundred Canadian dollars, exactly as it should be. I
+don’t mind spending ten minutes finding that out with you.
