@@ -34,45 +34,80 @@ as ordinary as an invitation could do.
 
 Nobody yelled. They told me to fix it and learn from it.
 
-The part I keep coming back to is that they asked *me*. They had just learned something fairly
-unflattering about my judgment. If they’d handed the fix to somebody who knew the system better and
-told me to watch, I could hardly have argued. Instead I got to go back into the thing I’d broken and
-find out what I’d missed. There was work to do, and it was still mine.
+It’s a funny thing to be grateful for, having to clean up your own mess.
 
-Later at Shopify I put my hand up for multi-currency. People were talking about two years. We had a
-prototype in a couple of weeks. Montreal killed it on payments risk.
+The part I keep coming back to is that they asked _me_. If they’d handed the fix to somebody who
+knew the system better and told me to watch, I could hardly have argued. Instead I got to go back
+into the thing I’d broken and figure out what I’d missed. There was work to do, and it was still
+mine.
 
-Fair.
+Mind you, I’d prefer to have somebody stop me _before_ I break Shopify.
 
-In the next rounds of prototyping and arguing, we got down to things like which currency a number
-belonged to. The shop could be working in one currency and the customer in another. A number can
-look perfectly respectable while the software is wrong about whose money it is. We had to make that
-distinction explicit without breaking the code that already handled money. We shipped in under a
-year, but the first prototype wasn’t the thing we shipped. I’m glad nobody let us pretend it was
-close enough.
+Later I put my hand up for multi-currency. Folks at Shopify were calling it open-heart surgery.
+People were talking about two years. We had a prototype in a couple of weeks.
 
-I think about those two decisions together. In one, people let me keep the work when they had a good
-reason to take it away. In the other, people stopped a design I’d put my name on. I want to be able
-to do both for someone. The harder version is when it’s my design and they’re the one saying no.
+The team in Montreal killed it. Too much risk on the payments side. Fair.
 
-Say somebody messages me because a number looks wrong. They don’t know yet if there’s a bug or if
-they’ve misread the screen. I can ask them to go away and come back when they’re sure. That saves me
-ten minutes today. It also tells them how much homework to do before bothering me next time, when
-the number might actually be wrong. I’d rather look at the screen with them while neither of us
-knows. If it’s nothing, fine. We can go back to what we were doing.
+Say I run a shop in Canada. You’re in the States, buying something from me in US dollars. Somewhere
+in the bowels of Shopify there’s a piece of code looking at $100.
 
-I like giving people a reason to talk that isn’t a status update. Ask a decent question over coffee
-and leave enough time to hear the answer. Give people the option to draw a graph of their life and
-talk it through with a few colleagues. Give them just as easy a way to pass. Someone can keep their
-life to themselves and still be the first person in a meeting to tell me I’ve got the wrong end of a
-problem. I want them in the room, too.
+Whose dollars?
 
-And when they’re right, I still have to decide what to do with the work. If it’s a payment that
-could be wrong, stop it. If the person who made the mistake can repair it with somebody beside them,
-I’d rather put somebody beside them than quietly give their work away. I don’t always get to choose
-that. There are things I wouldn’t let someone touch twice alone. But I can be honest about what has
-to change before they get another shot, instead of leaving them to find out the next time all the
-interesting work goes to somebody else.
+I’d quite like to know before we charge your card.
 
-I want to hear “I think I broke it” while there’s still an *I think*. I want to be able to pull up a
-chair and say, “Show me.”
+<!-- prettier-ignore -->
+:::changed{since="rev-01"}
+Who built the next prototype?
+
+We did. And the one after that.
+:::
+
+We argued through all sorts of ways somebody could make a buck off the difference between two
+exchange rates. We ended up building MoneyBags to keep track of the amount in the shop’s currency
+and the amount in yours, without breaking all the code that only knew about one. We shipped in
+under a year.
+
+Now put me on the other side of that conversation. I see a problem with the way you’re handling a
+payment. Of course I’m going to stop you from shipping it. Where I get myself in trouble is when
+I think I know how to fix it.
+
+In the time it’ll take me to explain it to you I can probably just do it. You’ve been beating your
+head against this thing. Let me take it off your plate.
+
+And there goes your next prototype.
+
+I can walk away from that conversation still trusting you to do the work. How the hell would you
+know?
+
+There are things I wouldn’t let you touch twice alone. Fine. Let’s get somebody who knows payments
+inside out to work through it with you. And if I really do have to take the work away, I owe you a
+conversation about why and what it’ll take to get it back. You shouldn’t have to figure it out by
+watching all the interesting work go to somebody else.
+
+I want people to come find me long before we get to that point. That’s asking a lot if the only
+time we ever talk is when I think they’ve screwed something up.
+
+I like giving folks a reason to talk that isn’t a status update. Doubly so when we’re all working
+from home. Play a game together once in a while. Steal a question from _The Ungame_ for your next
+coffee chat and leave enough time to hear the answer.
+
+I love the life graph. Take fifteen minutes and draw the ups and downs of your life on a piece of
+paper. It’s amazing the things you remember drawing a line across a page. Get together in groups of
+four or five and give anyone who wants to share five or ten minutes to walk the others through it.
+You get to decide which of those stories you want to tell.
+
+If I tell you it’s optional and then go around the room, you get to be the one person who won’t
+tell everybody about your childhood. How optional was that? Ask who’d like to go next. When nobody
+else puts their hand up, you’re done.
+
+You can tell me your whole life story and still have to think twice about interrupting my afternoon
+because a number on your screen looks funny.
+
+Maybe you’ve misread it. Maybe it’s a bug. I can ask you to go away and come back when you’re sure.
+That saves me ten minutes today. It also tells you how much homework to do before bothering me next
+time, when the number might actually be wrong.
+
+I want to hear “I think I broke it” while there’s still an _I think_.
+
+And if we pull up the order together and spend ten minutes figuring out that, yup, those are
+Canadian dollars, I’m good with that.
