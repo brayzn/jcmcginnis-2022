@@ -55,53 +55,39 @@ In 2017 I put my hand up for multi-currency. People called it open-heart surgery
 were, of course, still open.
 
 Two years, people said. There were four or five of us, and in a couple of weeks we had something
-we could show. We’d come up with a trick that let the code convert money without the developer
-having to write out the conversion. A little metaprogramming and a great deal of apparent
-simplicity. It was quite a pleasing thing to get working.
+we could show. We’d come up with a bit of metaprogramming to handle currency conversion. Magic
+conversion. It was quite a pleasing thing to get working.
 
-Phil Tolton, in Montreal, wasn’t going to let us ship it. I flew out to talk to him. I meant
-to talk him into letting us keep the trick.
+Phil Tolton, in Montreal, wasn’t going to let us ship it. I flew out to talk to him. I meant to
+talk him into letting us keep the trick.
 
-Take a hundred dollars. I have a shop in Canada and you’re buying from me in Ohio. My books
-are in Canadian dollars; you paid in American. Now you’ve sent the thing back. The developer
-writing your refund reaches for the total. A hundred. There’s nothing particularly suspicious
-about a hundred.
-
-Phil could see what we were leaving for that developer. We’d made the conversion look like
-something you didn’t have to think about, when the currency was precisely what you needed to
-think about. You could do the right arithmetic on the wrong money. It might look fine to the
-next person who read the code, too.
-
-By the time I left Montreal I was thinking about how long we’d be asking other people to
-live with our cleverness.
+Phil was thinking about the developer who came after us. That person could write an entirely
+ordinary-looking line of code and mix up currencies without realizing it. Nothing had to go
+wrong with our demo for that to be true. By the time I left Montreal I was thinking about how
+long we’d be asking other people to live with our cleverness.
 
 Phil’s a good friend now.
 
 <!-- prettier-ignore -->
 :::changed{since="rev-01"}
-We were the ones who built the next prototype. There would be dozens, and arguments about who
-could make a little money out of the difference between two rates. What finally held up was
-keeping two amounts together from the start: the amount in the shop’s currency and the amount
-in the customer’s. MoneyBag, we called it. The older code could still read the amount it
-expected while we worked our way through all the places that needed to know about the other one.
+When I broke the invites, I wanted them to leave me enough room to put it right. When Phil
+objected, I wanted him to hear me out. I hadn’t bought the plane ticket to hear _him_ out.
 
-We shipped in under a year.
+We talk about giving people more responsibility once they’ve earned our trust. Fair enough.
+But what are they supposed to earn it with if all we leave them are the decisions we’d have
+made for them? I’d given the people at Shopify a good reason to doubt my judgment. They left
+me with a decision that required it.
+
+I want to be able to tell you that something can’t go out as it is, and leave you with the
+question of what would make it good enough. I want you to be able to tell me the same thing
+when I’m rather pleased with what I’ve built. That’s a dearer sort of trust than I used to
+think. There’s always a moment when I could spare myself the trouble and make the decision
+for both of us.
 :::
 
-I think about Montreal when I can see the trouble in somebody else’s work. I can stop it going
-out. Then comes the part I’m rather more likely to get wrong. I can see a fix, too, and it’ll
-take me nearly as long to explain it as it would to do it myself. _Let me take that off your
-plate._ I can mean it kindly. I get to go home feeling useful. You get to go home wondering
-what I’ll let you do next.
+We built the next prototype. There would be dozens of prototypes and some fairly involved arguments
+about exchange rates before we shipped. In the version we shipped, the amount in the shop’s currency
+and the amount in the customer’s were kept together, with room for the older code that still expected
+one. We called it MoneyBag. It took us less than a year.
 
-There are things I wouldn’t let you try twice on your own. Someone who knows payments inside
-out can sit beside you, and sometimes the work really does have to go to somebody else. I owe
-you a conversation in that case. You shouldn’t have to find out where you stand by seeing who
-gets invited to the next meeting.
-
-I’d like you to come find me before either of us knows there’s a problem. You have an order
-in front of you and a number that looks wrong. I can send you away until you’re sure. That
-will save me some time, including, quite possibly, the next time you see a number like it.
-
-Or we can pull up the order. Maybe it’s a hundred Canadian dollars, exactly as it should be. I
-don’t mind spending ten minutes finding that out with you.
+The work had stayed with us. Our first answer hadn’t.
