@@ -26,25 +26,33 @@ versions:
 
 <!-- prettier-ignore -->
 :::changed{since="rev-01"}
-I broke Shopify in my first year. Account invites, of all things. They slipped past the rate limits
-and overloaded the databases. I’d come over from Boltmade, where I’d been the first hire. Now I was
-on special projects at a company of roughly a thousand people, finding out how much damage something
-as ordinary as an invitation could do.
+I broke Shopify in my first year. Account invites, of all things.
+
+I’d been working on getting them out fast enough for our biggest merchants. There’s a limit to how
+fast you can ask Shopify to do something over the API. We raised that limit so those merchants could
+send more invites. Then I got paged. The invites were overloading the databases.
+
+Oh fuck.
+
+I wasn’t one to break things. Or at least that’s how I thought of myself. Perfectionist millennial
+and all that.
+
+The limit gave us a way to stop the immediate damage. It also left a merchant with a launch
+problem. We still owed them something that worked at the speed they needed.
+
+What I remember next is being asked what I thought the fix was.
+
+I thought they’d bring in somebody senior. Or that there’d be some new approval I’d have to get
+before I went near that limit again. Neither happened. I knew how I’d broken it. The job was to go
+fix it and come back when I could say why I thought it would hold.
+
+It was a good question. By then I knew quite a lot about how _not_ to send an invitation.
 :::
 
-Nobody yelled. They told me to fix it and learn from it.
+Mind you, I’d still rather somebody stop me _before_ I break Shopify. A little later, somebody did.
 
-It’s a funny thing to be grateful for, having to clean up your own mess.
-
-The part I keep coming back to is that they asked _me_. If they’d handed the fix to somebody who
-knew the system better and told me to watch, I could hardly have argued. Instead I got to go back
-into the thing I’d broken and figure out what I’d missed. There was work to do, and it was still
-mine.
-
-Mind you, I’d prefer to have somebody stop me _before_ I break Shopify.
-
-Later I put my hand up for multi-currency. Folks at Shopify were calling it open-heart surgery.
-People were talking about two years. We had a prototype in a couple of weeks.
+I put my hand up for multi-currency. Folks at Shopify were calling it open-heart surgery. People
+were talking about two years. We had a prototype in a couple of weeks.
 
 The team in Montreal killed it. Too much risk on the payments side. Fair.
 
